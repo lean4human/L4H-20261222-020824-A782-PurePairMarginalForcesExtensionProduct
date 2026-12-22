@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "With a one dimensional remainder the second factor is the unit scalar.",
+      "clause": "purePairMarginalForcesExtensionProduct",
+      "conclusion": "Tracing out the auxiliary index gives the projector times a positive trace one matrix.",
+      "definitions": "The columns represent amplitudes indexed by the remaining system and the auxiliary purifying system.",
+      "dependencies": "The squared norms of components perpendicular to the unit vector sum to zero by the marginal identity. Each column is therefore proportional to the unit vector. The proportionality coefficients give the remaining Gram matrix. A square root factorization supplies the requisite finite purification for any extension.",
+      "hypotheses": "The pair marginal is the prescribed rank one projector on a unit vector.",
+      "nonvacuity": "A tensor product of the given unit vector and any normalized remaining vector realizes the premise.",
+      "quantifiers": "All positive finite pair, remainder and auxiliary dimensions are covered.",
+      "scope_and_credit": "Page one discusses the pure maximally entangled pair case. The submitted extension to any pure pair is expressly distinguished from this motivation.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "d5188887b3ec81e528f1a75df78d0d1684c14d29eb6e9672aedb373e726facfc",
+  "repository": "lean4human/L4H-20261222-020824-A782-PurePairMarginalForcesExtensionProduct",
+  "reviewer_operation": "site-review-kfYWc5qPL2PaNGj7b0VzmxSbBegkGbePfUxC_iDT8Mo",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "All positive finite pair, remainder and auxiliary dimensions are covered. The columns represent amplitudes indexed by the remaining system and the auxiliary purifying system. The pair marginal is the prescribed rank one projector on a unit vector. Tracing out the auxiliary index gives the projector times a positive trace one matrix.",
+  "source_digest": "64207de1d9f7c49e955ff690900e279bfbd65ddbb72520814668b14135273022",
+  "target_id": "proposition"
+}

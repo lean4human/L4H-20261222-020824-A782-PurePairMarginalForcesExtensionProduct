@@ -12,21 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "221cb34e5f2ad8028a3c3825ea37505a7482cf7fa21c5ba6ad149de38705d8d9",
-      "source": {
-        "revision": "8b5777fe1e010747357029c1c8c7aa085f8b4096",
-        "path": "README.md",
-        "sha256": "64207de1d9f7c49e955ff690900e279bfbd65ddbb72520814668b14135273022",
-        "authors": [
-          "Xue Yang",
-          "Yun-Tong Xu",
-          "Shao-Ming Fei",
-          "Ming-Xing Luo"
-        ],
-        "locator": "Page 1, Section I, paragraph beginning In a multipartite system",
-        "prior_credit": "Yang, Xu, Fei and Luo state the monogamy implication, citing Coffman, Kundu and Wootters and the review by Zong, Song and Cao. The independent Lean proof uses the elementary rank-one marginal factorization, a sufficient stronger assertion for this pure-pair case."
-      },
       "reading": {
         "en": {
           "statement": "If the marginal of a finite-dimensional bipartite subsystem is a normalized rank-one pure-state projector, any finite quantum extension factors as that projector tensored with a normalized positive semidefinite state of the remaining system. In particular this holds for a maximally entangled pure pair.",
@@ -38,7 +23,46 @@
           "title": "纯双体边缘态迫使其与剩余系统乘积分解",
           "value": "对原文确定的有限维数学陈述作精确形式化与独立核验，并明确其适用范围。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The environment or remaining system may be one-dimensional and the remaining density may be singular.",
+        "correspondence": {
+          "conclusion": "If the marginal of a finite-dimensional bipartite subsystem is a normalized rank-one pure-state projector, any finite quantum extension factors as that projector tensored with a normalized positive semidefinite state of the remaining system. In particular this holds for a maximally entangled pure pair.",
+          "correspondence": "Every finite mixed extension admits a purification. The pair marginal is AA† in this representation. Each column of A lies on the line of the normalized projector by a squared-norm identity. The column coefficients define the remaining density as a positive semidefinite Gram matrix of trace one. The displayed entrywise identity is exactly the desired product, which excludes entanglement of the pair with the rest.",
+          "definitions": "The two parties together have dimension d, the rest dimension r, and a purifying environment dimension e, all positive. Represent the extension by a finite purification amplitude matrix A. Its pair marginal AA† equals the normalized pure projector. The extension is obtained by tracing out the purifying environment.",
+          "hypotheses": "The two parties together have dimension d, the rest dimension r, and a purifying environment dimension e, all positive. Represent the extension by a finite purification amplitude matrix A. Its pair marginal AA† equals the normalized pure projector. The extension is obtained by tracing out the purifying environment.",
+          "reviewer": "site-review-kfYWc5qPL2PaNGj7b0VzmxSbBegkGbePfUxC_iDT8Mo",
+          "scope": "Page 1, Section I, paragraph beginning In a multipartite system",
+          "source_statement": "If the marginal of a finite-dimensional bipartite subsystem is a normalized rank-one pure-state projector, any finite quantum extension factors as that projector tensored with a normalized positive semidefinite state of the remaining system. In particular this holds for a maximally entangled pure pair."
+        },
+        "dependencies": "Finite-dimensional complex vectors, finite sums, real logarithms and positive semidefinite matrices in Mathlib, as applicable.",
+        "domains": "The two parties together have dimension d, the rest dimension r, and a purifying environment dimension e, all positive. Represent the extension by a finite purification amplitude matrix A. Its pair marginal AA† equals the normalized pure projector. The extension is obtained by tracing out the purifying environment.",
+        "evidence": {
+          "audit_sha256": "180c286310faf428fd02c21136d6c8b8853e948b74dd9effbb672a113d45114d",
+          "owner_pull_request": 1,
+          "proposal_sha256": "d5188887b3ec81e528f1a75df78d0d1684c14d29eb6e9672aedb373e726facfc"
+        },
+        "nonvacuity": "For any normalized pair vector, tensor it with an arbitrary normalized pure state on the rest and environment. This satisfies the marginal condition, including the maximally entangled pair.",
+        "preparer": "site-publication-8b5777fe1e010747357029c1c8c7aa085f8b4096",
+        "reviewer": "site-review-kfYWc5qPL2PaNGj7b0VzmxSbBegkGbePfUxC_iDT8Mo",
+        "source_sha256": "64207de1d9f7c49e955ff690900e279bfbd65ddbb72520814668b14135273022",
+        "target_digest": "221cb34e5f2ad8028a3c3825ea37505a7482cf7fa21c5ba6ad149de38705d8d9"
+      },
+      "source": {
+        "authors": [
+          "Xue Yang",
+          "Yun-Tong Xu",
+          "Shao-Ming Fei",
+          "Ming-Xing Luo"
+        ],
+        "locator": "Page 1, Section I, paragraph beginning In a multipartite system",
+        "path": "README.md",
+        "prior_credit": "Yang, Xu, Fei and Luo state the monogamy implication, citing Coffman, Kundu and Wootters and the review by Zong, Song and Cao. The independent Lean proof uses the elementary rank-one marginal factorization, a sufficient stronger assertion for this pure-pair case.",
+        "revision": "8b5777fe1e010747357029c1c8c7aa085f8b4096",
+        "sha256": "64207de1d9f7c49e955ff690900e279bfbd65ddbb72520814668b14135273022"
+      },
+      "state": "ready",
+      "target_digest": "221cb34e5f2ad8028a3c3825ea37505a7482cf7fa21c5ba6ad149de38705d8d9"
     }
   }
 }
